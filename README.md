@@ -15,3 +15,6 @@ Terminal Commands:<br>
 
 
 ### See 'report.pdf' for project report
+
+### See 'Leg_IK.MP4' for video of 3-axis leg inverse kinematics
+Video shows the RP2040-servo board connected to the 3 servo motors as well as the terminal showing the predicted value and actual value after the inverse kinematics.
