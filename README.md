@@ -1,5 +1,5 @@
-# Hexapod-Project
-Hexapod utilizing RP2040 using micropython for Mechatronics graduate project.<br>
+# Hexapod-Leg-Inverse Kinematics-Project
+Hexapod 3-axis Leg utilizing RP2040 using micropython for Mechatronics graduate project.<br>
 code.py contains the Inverse Kinematics code for the RP2040 controller.  desktop_code.py contains code that can be run on a desktop IDE.<br>
 
 ### Instructions once repository is downloaded
